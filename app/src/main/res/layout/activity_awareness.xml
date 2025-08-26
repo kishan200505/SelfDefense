@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Self-Defense Quiz"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#E0E0E0"
+        android:padding="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose a Topic"
+        android:textSize="18sp"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/topicClothingButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clothing Quiz"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/topicStrengthButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Strength Quiz"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/topicSafetyButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Safety Quiz"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/topicDefenseButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Defense Quiz"/>
+
+</LinearLayout>
